@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914743696442",
+    "project_id": "treat-assignment-1ddba",
+    "storage_bucket": "treat-assignment-1ddba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914743696442:android:11410bbe00d86bcfab2903",
+        "android_client_info": {
+          "package_name": "com.petrushevskiapps.treat_assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmeTa0-99DW60kGViPSYQ1oZnXMMj9e9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
